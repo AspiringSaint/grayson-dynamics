@@ -1,0 +1,58 @@
+[
+    {
+        "icon": "Keyboard",
+        "title": "Web Design & Development",
+        "description": "We craft responsive, high-performance websites that merge sleek UI with robust architecture — optimized for speed, scalability, and user engagement.",
+        "height": 68,
+        "width": 48
+    },
+    {
+        "icon": "Smartphone",
+        "title": "Mobile App Development",
+        "description": "From concept to deployment, we create intuitive mobile applications that offer seamless experiences across iOS and Android. We ensure your app is fast, reliable, and aligned with your users' expectations—built for growth and engagement.",
+        "height": 68,
+        "width": 48
+    },
+    {
+        "icon": "Package",
+        "title": "Custom Software Development",
+        "description": "We develops custom software that aligns with your operations, not the other way around. Whether it’s internal tools, enterprise platforms, or specialized applications, we deliver efficient, scalable solutions that solve your unique challenges.",
+        "height": 68,
+        "width": 48
+    },
+    {
+        "icon": "Cpu",
+        "title": "AI & Automation",
+        "description": "We automate repetitive, manual tasks through intelligent workflow design, integrations, and scripting. Our solutions reduce overhead, minimize errors, and free your team to focus on strategic initiatives.",
+        "height": 68,
+        "width": 30
+    },
+    {
+        "icon": "Wrench",
+        "title": "Support & Maintenance",
+        "description": "Our commitment doesn’t end at deployment. We provide comprehensive support, regular updates, performance monitoring, and quick resolution of issues—ensuring your systems remain secure, stable, and up-to-date.",
+        "height": 68,
+        "width": 38
+    },
+    {
+        "icon": "LayoutGrid",
+        "title": "UI/UX Design",
+        "description": "We approach interface design with a focus on clarity, accessibility, and conversion. Our team creates user-centric experiences that are not only visually engaging but also aligned with your audience's behavior and needs.",
+        "height": 68,
+        "width": 30
+    },
+    {
+        "icon": "CloudHail",
+        "title": "DevOps & CI/CD",
+        "description": "We implement DevOps best practices, continuous integration, and delivery pipelines to accelerate your development lifecycle. From automated testing to zero-downtime releases, we ensure your systems are agile and resilient.",
+        "height": 68,
+        "width": 38
+    },
+    {
+        "icon": "Link",
+        "title": "API Development & Integration",
+        "description": "We develop custom APIs and integrate third-party services to ensure your platforms communicate seamlessly. Our integrations are secure, reliable, and designed to support interoperability at scale.",
+        "height": 68,
+        "width": 48
+    }
+]

@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #090502;
+  color: white;
+}
+
+.main-div {
+  overflow: hidden;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+.brand-logo {
+  width: 75px;
+  height: 50px;
+}
+
+.brand-name {
+  font-size: 46px;
+  font-weight: 700;
+}
+
+.navbar-items ul {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+  list-style-type: none;
+}
+
+.navbar-items li {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url('./assets/bg-1.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100vw;
+  padding-bottom: 5rem;
+}
+
+.hero .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 32px;
+  color: #FFBD59;
+}
+
+.hero .h2s {
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 511px;
+  text-align: center;
+}
+
+.hero .ps {
+  margin-bottom: 2rem;
+}
+
+.hero button {
+  padding: 12px 40px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  color: white;
+  background: #FF3131;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.tribox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.tbx {
+  padding: 5px 10px;
+}
+
+.tbx.t-red {
+  background: #FF3131;
+}
+
+.tbx.t-yellow {
+  background: #FFBD59;
+}
+
+.tbx.t-blue {
+  background: #0CC0DF;
+}
+
+.about {
+  max-width: 778px;
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 13rem;
+}
+
+.about h2 {
+  font-size: 42px;
+  color: #FF3131;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.about p {
+  font-size: medium;
+  font-weight: 300;
+  text-align: center;
+}
+
+.solutions {
+  max-width: 778px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.solutions h2 {
+  font-size: 42px;
+  color: #FF3131;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.solutions .cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.solutions .cards .card {
+  height: 330px;
+  width: 220px;
+  border: 1px solid #0CC0DF;
+  border-radius: 20px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.solutions .cards .card .card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card-title p {
+  font-size: medium;
+  font-weight: bold;
+}
+
+.card .card-description {
+  font-size: small;
+  padding-top: 1rem;
+  text-align: left;
+}
+
+.solutions-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.solutions-footer img {
+  margin-top: 3rem;
+}
+
+.solutions h3 {
+  color: #FF3131;
+}
+
+.solutions-footer p {
+  font-weight: 300;
+  font-size: small;
+  margin-top: 1rem;
+}
+
+.contact {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5rem;
+  overflow: hidden;
+}
+
+.contact::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('./assets/bg-1.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  transform: scaleX(-1);
+  /* flips horizontally */
+  z-index: -1;
+}
+
+.contact form {
+  height: 710px;
+  width: 443px;
+  background: #FF3131;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  padding: 1.7rem;
+}
+
+.contact form h2 {
+  text-align: center;
+  margin-top: 1rem;
+  text-transform: uppercase;
+  font-size: x-large;
+  margin-bottom: 2rem;
+}
+
+.contact form .form-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+
+}
+
+.contact form .form-input label {
+  font-size: medium;
+}
+
+.contact form .form-input input {
+  padding: .5rem;
+  outline: none;
+}
+
+.contact form .form-input textarea {
+  height: 280px;
+  resize: none;
+  outline: none;
+  padding: .5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-bottom: 0.5rem;
+}
+
+.contact form button {
+  padding: 1rem;
+  background: #FFBD59;
+  outline: none;
+  font-weight: 700;
+  font-size: large;
+  border-radius: 5px;
+  text-transform: uppercase;
+}
+
+.footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.footer .upper {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8rem;
+  margin-bottom: 3rem;
+}
+
+.footer .upper .footer-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer .upper .footer-left .logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.footer .upper .footer-left .logo p {
+  font-size: x-large;
+  font-weight: 800;
+}
+
+.footer .upper .footer-left .logo .scope {
+  font-size: small;
+  font-weight: 300;
+}
+
+.footer .upper .footer-left .motto {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer .upper .footer-left p {
+  max-width: 330px;
+  font-weight: 300;
+  font-size: small;
+}
+
+.footer .upper .footer-right {
+  display: flex;
+  gap: 5rem;
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.footer .upper .footer-right ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer .upper .footer-right li {
+  list-style-type: none;
+
+}
+
+.footer .lower {
+  margin-top: 3rem;
+  border-top: 1px solid white;
+  padding-top: 1rem;
+}
+
+.footer .lower p {
+  text-align: center;
+  margin-top: 0.7rem;
+  font-size: small;
+  margin-bottom: 1rem;
+}
